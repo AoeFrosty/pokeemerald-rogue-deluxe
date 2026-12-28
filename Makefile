@@ -161,7 +161,7 @@ override CFLAGS += -gdwarf-4 -gstrict-dwarf -mthumb -mthumb-interwork -mabi=apcs
 ifeq ($(UNUSED_ERROR),0)
 override CFLAGS += -Wno-error=unused-variable -Wno-error=unused-const-variable -Wno-error=unused-parameter -Wno-error=unused-function -Wno-error=unused-but-set-parameter -Wno-error=unused-but-set-variable -Wno-error=unused-value -Wno-error=unused-local-typedefs
 # temp enable these; do we want to clean it up?
-override CFLAGS += -Wno-error=pointer-sign -Wno-error=sequence-point -Wno-error=return-type -Wno-error=maybe-uninitialized -Wno-error=missing-braces -Wno-error=uninitialized -Wno-error=return-mismatch -Wno-error=array-parameter=
+override CFLAGS += -Wno-error=pointer-sign -Wno-error=sequence-point -Wno-error=return-type -Wno-error=maybe-uninitialized -Wno-error=missing-braces -Wno-error=uninitialized #-Wno-error=return-mismatch -Wno-error=array-parameter=
 endif
 ROM := $(MODERN_ROM_NAME)
 OBJ_DIR := $(MODERN_OBJ_DIR_NAME)
